@@ -1,0 +1,13 @@
+{
+  "MaxParticles": 35,
+  "ReduceShadows": true,
+  "RemoveTextures": false,
+  "FPSLimit": 60,
+  "TextureQuality": "medium",
+  "AutoCleanEffects": true,
+  "AllowedParticleTypes": [
+    "Smoke",
+    "Fire",
+    "Sparkles"
+  ]
+}
